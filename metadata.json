@@ -1,0 +1,9 @@
+{
+  "name": "Resume Architect AI",
+  "description": "A professional resume builder that aligns your experience with target job descriptions using AI. Features ATS optimization and markdown export.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
